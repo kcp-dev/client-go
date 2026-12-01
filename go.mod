@@ -4,8 +4,8 @@ go 1.26.0
 
 require (
 	github.com/google/gnostic-models v0.7.1
-	github.com/kcp-dev/apimachinery/v2 v2.0.0-20261030114925-f4732ca5089f
-	github.com/kcp-dev/code-generator/v3 v3.0.0-20261030114925-e0b66fd3dfeb
+	github.com/kcp-dev/apimachinery/v2 v2.34.0
+	github.com/kcp-dev/code-generator/v3 v3.34.0
 	github.com/kcp-dev/logicalcluster/v3 v3.0.5
 	gopkg.in/evanphx/json-patch.v4 v4.13.0
 	k8s.io/api v0.37.0
